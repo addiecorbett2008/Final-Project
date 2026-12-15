@@ -1,7 +1,9 @@
 # Final-Project
 
 Theme: Workout Tracker
-Link:
+
+Link: https://addiecorbett2008.github.io/Final-Project/
+
 How to use: Enter how many sets and reps you completed for each exercise, and select the types of reps they were. Then click the button and calculate how many reps you did!
 
 Checklist:
